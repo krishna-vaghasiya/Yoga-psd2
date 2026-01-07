@@ -1,0 +1,888 @@
+.imagesection.background0 {
+    background-color: #f4f9f4;
+}
+
+.background1 {
+    padding: 2% 0px 7%;
+    background-color: #f4f9f4;
+    position: relative;
+}
+
+.nvbar {
+    margin-right: 0px;
+}
+
+.colnav {
+    background-color: #a7d7c5;
+}
+
+.dark-color {
+    background-color: #6c9894;
+}
+
+.logoimg {
+    background-color: #a7d7c5;
+}
+
+.nav-item {
+    margin-left: 80px;
+    color: #444444;
+    font-family: 'Baloo Bhai 2';
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.image {
+
+    position: relative;
+
+}
+
+.shape-width {
+    /* width:100%; */
+    position: relative;
+}
+
+.shape {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+}
+
+.sectionsep1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+}
+
+.shape1 {
+    width: 100%;
+
+}
+
+.shape2 {
+    position: absolute;
+    top: 65%;
+    right: 0px;
+    z-index: 3;
+    width: 270px;
+}
+
+.main-box {
+    padding: 25% 0px 0px;
+}
+
+.button {
+    background-color: #6c9894;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    padding: 9px 45px;
+    font-weight: 600;
+    font-family: 'Lato', sans-serif;
+}
+
+.button1 {
+    text-align: center;
+}
+
+.colorh2 {
+    font-size: 80px;
+    color: #6c9894;
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    font-weight: 700;
+}
+
+.colorp6 {
+    font-size: 21px;
+    color: #6c9894;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+
+}
+
+.background2 {
+    background-color: #6c9894;
+    padding: 6% 0px;
+    position: relative;
+}
+
+.choose-h2 {
+    font-size: 73px;
+    color: #f4f9f4;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.choose-p {
+    font-size: 17px;
+    color: #f4f9f4;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.colorh3 {
+    font-size: 35px;
+    color: #f4f9f4;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.colorp {
+    font-size: 18px;
+    color: #f4f9f4;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-top: 14px;
+    font-weight: 300;
+}
+
+.img {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    position: relative;
+}
+
+.shapeimg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    width: 80%;
+}
+
+.shape3 {
+    width: 100%;
+    /* position: relative; */
+}
+
+.design3 {
+    position: absolute;
+    top: 0px;
+    left: -22px;
+    width: 36%;
+}
+
+.background3 {
+    background-image: url('../image/Background.png');
+    padding: 5% 0px;
+    position: relative;
+}
+
+.ourstatsh3 {
+    font-size: 75px;
+    color: #6c9894;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+    font-weight: 600;
+}
+
+.ourstatsp {
+    font-size: 25;
+    color: #6c9894;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+}
+
+.icon-image1 {
+    border: 3px solid #6c9894;
+    border-radius: 50%;
+    width: 220px;
+    height: 220px;
+}
+
+.icon-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 23%;
+    margin-bottom: 18%;
+}
+
+.icon-h5 {
+    color: #6c9894;
+    font-size: 60px;
+    text-align: center;
+    margin-top: 55px;
+    font-family: 'Baloo Bhai 2';
+}
+
+.icon-h3 {
+    color: #6c9894;
+    font-size: 16px;
+    text-align: center;
+    font-family: 'Baloo Bhai 2';
+    margin-top: -15px;
+}
+
+.background4 {
+    /* padding: 10% 0px; */
+    background-color: #6c9894;
+}
+
+.button0 {
+    font-size: 22px;
+    color: #6c9894;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+    border: 0px;
+    padding: 5px 45px;
+}
+
+.button01 {
+    font-size: 22px;
+    color: #f4f9f4;
+    background-color: #6c9894;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+    border: 0px;
+    padding: 5px 45px;
+}
+
+.instructorh3 {
+    font-size: 75px;
+    color: #f4f9f4;
+    font-family: 'Baloo Bhai 2';
+}
+
+.instructorp {
+    font-size: 25px;
+    color: #f4f9f4;
+    font-weight: 200;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 6%;
+}
+
+.main-section {
+    padding: 50% 0px 0px;
+    margin-left: 15%;
+}
+
+.buttonimage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagess {
+    padding-left: 24px;
+    width: 100%;
+}
+
+.background5 {
+    background-color: #f4f9f4;
+    padding: 4% 0px;
+    position: relative;
+}
+
+.imageset {
+    width: 100%;
+}
+
+.sectionh20 {
+    font-size: 75px;
+    color: #6c9894;
+    font-family: 'Baloo Bhai 2';
+    margin-bottom: 20px;
+}
+
+.sectionp {
+    font-size: 20px;
+    color: #6c9894;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 40px;
+}
+
+.images1 {}
+
+.center1 {
+    padding: 35% 0px 0px 20%;
+    position: relative;
+}
+
+.design1 {
+    position: absolute;
+    top: 5%;
+    right: 0px;
+    width: 350px;
+}
+
+.background6 {
+    background-color: #6c9894;
+    padding: 7% 0px 5%;
+}
+
+.pricingh3 {
+    font-size: 75px;
+    color: #f4f9f4;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+}
+
+.pricingp {
+    font-size: 25px;
+    color: #f4f9f4;
+    font-weight: 300;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-color {
+    font-size: 37px;
+    color: #6c9894;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+.colorp1 {
+    font-size: 37px;
+    color: #6c9894;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.colorp00 {
+    font-size: 20px;
+    color: #6c9894;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.center09 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.button-set {
+    /* margin: 36px 0px; */
+    background-color: #6c9894;
+    border: none;
+    padding: 4% 32%;
+    border-radius: 4px;
+    font-size: 18px;
+    color: #ffffff;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+}
+
+.shape-width-image {
+    position: relative;
+}
+
+.background7 {
+    padding: 7% 0px;
+    background-image: url("../image/Image7.png");
+    position: relative;
+}
+
+.imagesection {
+    text-align: center;
+
+}
+
+.sectionp1 {
+    font-size: 40px;
+    color: #6c9894;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.sectionh2 {
+    font-size: 55px;
+    color: #6c9894;
+    font-family: 'Baloo Bhai 2';
+    text-align: center;
+    font-weight: 800;
+}
+
+.background8 {
+    padding: 7% 0px;
+    background-color: #6c9894;
+}
+
+.buttonsection {
+    text-align: center;
+}
+
+.form-input {
+    border: none;
+    font-family: 'Baloo Bhai 2';
+    padding: 8px 97px;
+    background-color: #ffff;
+    border-radius: 42px;
+    position: relative;
+
+}
+
+.icon-fa {
+    color: #6c9894;
+    padding: 9px 17px;
+    font-size: 15px;
+    border: none;
+    border-radius: 40px;
+    background-color: #CED2CC;
+    position: absolute;
+    right: 34%;
+
+}
+
+.buttonh2 {
+    font-size: 60px;
+    color: #f4f9f4;
+    font-family: 'Baloo Bhai 2';
+    font-weight: bold;
+}
+
+.buttonp {
+    font-size: 25px;
+    color: #f4f9f4;
+    font-weight: 200;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+}
+
+.background9 {
+    padding: 10% 0px;
+    background-color: #f4f9f4;
+}
+
+.footersectionh2 {
+    font-size: 33px;
+    color: #6c9894;
+    font-family: 'Baloo Bhai 2';
+    font-weight: bold;
+}
+
+.footersectionp {
+    font-size: 19px;
+    color: #6c9894;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.image4 {
+    margin-right: 15px;
+
+}
+
+@media screen and (max-width:990px) {
+    .background1 .main-box .colorh2 {
+        margin-top: -13%;
+        font-size: 98px;
+    }
+
+    .background1 .main-box .button1 .button {
+        margin-bottom: 3%;
+    }
+
+    .background1 .shape2 {
+        display: none;
+    }
+
+    .background2 .choose-h2 {
+        font-size: 98px;
+        margin-top: 8%;
+    }
+
+    .background2 .choose-p {
+        font-size: 24px;
+    }
+
+    .background2 .colorh3 {
+        font-size: 73px;
+        margin-top: 13%;
+    }
+
+    .background2 .colorp {
+        font-size: 25px;
+        margin-bottom: 10%;
+    }
+
+    .background4 .main-section .instructorh3 {
+        margin-top: -34%;
+        text-align: center;
+
+    }
+
+    .background4 .main-section .instructorp {
+        text-align: center;
+        margin-bottom: 10%;
+        font-size: 30px;
+    }
+
+    .background4 .main-section .button0 {
+        display: none;
+    }
+
+    .background4 .main-section {
+        margin-left: 0px;
+    }
+
+    .background5 .design1 {
+        display: none;
+    }
+
+    .background5 .center1 {
+        text-align: center;
+        padding-left: 0px;
+    }
+
+    .background5 .center1 .sectionh20 {
+        font-size: 60px;
+        font-weight: 900;
+        margin-top: -17%;
+    }
+
+    .background5 .center1 .button01 {
+        margin-bottom: 5%;
+    }
+
+    .background6 .pricingh3 {
+        font-size: 98px;
+        font-weight: 600;
+        margin-top: 5%;
+    }
+
+    .background6 .pricingp {
+        margin-bottom: 8%;
+    }
+
+    .background6 .card {
+        margin-top: 40px;
+    }
+
+    .background7 .imagesection .sectionp1 {
+        font-size: 33px;
+        margin-bottom: 6%;
+        margin-top: 10%;
+    }
+
+    .background7 .imagesection .sectionh2 {
+        font-size: 60px;
+    }
+
+    .background8 .buttonsection {
+        margin-top: 10%;
+        margin-bottom: 10%;
+    }
+
+    .background8 .center6 .icon-fa {
+        display: none;
+    }
+
+    .background8 .center6 .form-input {
+        text-align: center;
+    }
+
+    .background8 .center6 {
+        margin-top: 7%;
+    }
+
+    .background9 .footersectionh2 {
+        font-size: 50px;
+        margin-top: 6%;
+    }
+}
+
+@media screen and (max-width:800px) {
+    .background1 .main-box .colorh2 {
+        margin-top: -13%;
+        font-size: 98px;
+    }
+
+    .background1 .main-box .button1 .button {
+        margin-bottom: 3%;
+    }
+
+    .background1 .shape2 {
+        display: none;
+    }
+
+    .background2 .choose-h2 {
+        font-size: 98px;
+        margin-top: 8%;
+    }
+
+    .background2 .choose-p {
+        font-size: 24px;
+    }
+
+    .background2 .colorh3 {
+        font-size: 73px;
+        margin-top: 13%;
+    }
+
+    .background2 .colorp {
+        font-size: 25px;
+        margin-bottom: 10%;
+    }
+
+    .background4 .main-section .instructorh3 {
+        margin-top: -34%;
+        text-align: center;
+
+    }
+
+    .background4 .main-section .instructorp {
+        text-align: center;
+        margin-bottom: 10%;
+    }
+
+    .background4 .main-section .button0 {
+        display: none;
+    }
+
+    .background4 .main-section {
+        margin-left: 0px;
+    }
+
+    .background5 .imageset {
+        margin-top: 8%;
+        margin-bottom: -19%;
+    }
+
+    .background5 .design1 {
+        display: none;
+    }
+
+    .background5 .center1 {
+        text-align: center;
+        padding-left: 0px;
+    }
+
+    .background5 .center1 .sectionh20 {
+        font-size: 60px;
+        font-weight: 900;
+    }
+
+    .background5 .center1 .button01 {
+        margin-bottom: 5%;
+    }
+
+    .background6 .pricingh3 {
+        font-size: 98px;
+        font-weight: 600;
+        margin-top: 5%;
+    }
+
+    .background6 .pricingp {
+        margin-bottom: 8%;
+    }
+
+    .background6 .card {
+        margin-top: 40px;
+    }
+
+    .background7 .imagesection .sectionp1 {
+        font-size: 33px;
+        margin-bottom: 6%;
+        margin-top: 10%;
+    }
+
+    .background7 .imagesection .sectionh2 {
+        font-size: 60px;
+    }
+
+    .background8 .buttonsection {
+        margin-top: 10%;
+        margin-bottom: 10%;
+    }
+
+    .background8 .center6 .icon-fa {
+        display: none;
+    }
+
+    .background8 .center6 .form-input {
+        text-align: center;
+    }
+
+    .background8 .center6 {
+        margin-top: 7%;
+    }
+
+    .background9 .footersectionh2 {
+        font-size: 50px;
+        margin-top: 6%;
+    }
+}
+
+@media screen and (max-width:480px) {
+    .background1 .image {
+        display: none;
+    }
+
+    .background1 .shape1 {
+        display: none;
+    }
+
+    .background1 .main-box .colorh2 {
+        font-size: 55px;
+        margin-bottom: 20px;
+    }
+
+    .background1 .main-box .colorp6 {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+    .background1 .shape2 {
+        display: none;
+    }
+
+    .background1 .main-box .button1 .button {
+        margin-bottom: 10%;
+    }
+
+    .background2 .colorh3 {
+        font-size: 43px;
+    }
+
+    .background2 .choose-h2 {
+        font-size: 50px;
+        margin-bottom: 20px;
+        margin-top: 13%;
+        font-weight: 900;
+    }
+
+    .background2 .choose-p {
+        font-size: 20px;
+        margin-bottom: 35px;
+    }
+
+    .background2 .colorp {
+        margin-bottom: 15%;
+        font-size: 20px;
+    }
+
+    .background3 .ourstatsh3 {
+        font-size: 60px;
+    }
+
+    .background3 .ourstatsp {
+        font-size: 21px;
+    }
+
+    .background3 .icon-center .icon-image1 {
+        margin-top: -17%;
+    }
+
+    .background4 .main-section {
+        margin-left: 0px;
+        text-align: center;
+    }
+
+    .background4 .main-section .instructorh3 {
+        font-size: 53px;
+        margin-top: -37%;
+    }
+
+    .background4 .main-section .instructorp {
+        font-size: 20px;
+    }
+
+    .background4 .main-section .button0 {
+        margin-bottom: 20%;
+    }
+
+    .background4 .imagess img {
+        width: 100%;
+        padding-bottom: 55%;
+        margin-left: -4%;
+    }
+
+    .background4 {
+        margin-bottom: -35%;
+    }
+
+    .background5 .design1 {
+        display: none;
+    }
+
+    .background5 .center1 {
+        text-align: center;
+        /* margin-left: -20%; */
+    }
+
+    .background5 .center1 .sectionh20 {
+        font-size: 39px;
+        margin-top: -5%
+    }
+
+    .background5 .center1 .button01 {
+        margin-bottom: 25px;
+    }
+
+    .background6 .pricingh3 {
+        font-size: 67px;
+    }
+
+    .background6 .pricingp {
+        font-size: 24px;
+    }
+
+    .background6 .card {
+        margin-bottom: 25px;
+    }
+
+    .background6 .card .card-body .button-set {
+        font-size: 17px;
+    }
+
+    .background7 .imagesection .sectionp1 {
+        font-size: 25px;
+    }
+
+    .background7 .imagesection .shape-width-image .shape {
+        width: 80%;
+    }
+
+    .background7 .imagesection .shape-width-image .shape-width {
+        width: 100%;
+    }
+
+    .background7 .imagesection .sectionh2 {
+        font-size: 38px;
+    }
+
+    .background8 .buttonsection .buttonh2 {
+        font-size: 49px;
+    }
+
+    .background8 .center6 .form-input {
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .background8 .center6 .icon-fa {
+        display: none;
+    }
+
+    .background9 .footersectionh2 {
+        font-size: 40px;
+        margin: 23px 0px;
+    }
+}
